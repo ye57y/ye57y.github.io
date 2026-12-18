@@ -348,3 +348,53 @@ tbody tr:last-child td {
 .guides li {
   margin-bottom: 0.3rem;
 }
+
+.guides h3 {
+  margin-top: 1.25rem;
+}
+
+.author-box {
+  background: #eef3f9;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.05rem;
+  margin: 1.15rem 0 0.25rem;
+}
+
+.author-box h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.author-box p {
+  margin: 0;
+}
+
+.figure {
+  margin: 1.15rem 0 1.35rem;
+}
+
+.figure svg {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.figure figcaption {
+  margin-top: 0.45rem;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.pillar-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
